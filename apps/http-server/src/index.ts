@@ -9,7 +9,7 @@ app.get('/signin', (req,res) =>{
     res.send("Hello world");
 })
 app.get('/chat', (req,res) =>{
-    res.send("Hello world");
+    res.send("Hello world anish");
 })
 
 app.listen(3001);
